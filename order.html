@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://pyscript.net/releases/2025.7.3/core.css">
+    <script type="module" src="https://pyscript.net/releases/2025.7.3/core.js"></script>
+    <title>Pure Kickz Ordering</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background-image: url("https://wallpapercave.com/wp/1PDOsRI.jpg");
+            background-size: cover;
+            background-position: center;
+            color: white;
+        }
+
+        header {
+            background-color: black;
+            padding: 15px 0;
+            text-align: center;
+        }
+
+        header h1 {
+            color: gold;
+            margin: 0;
+        }
+
+        nav a {
+            margin: 0 15px;
+            color: gold;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+        h2 {
+            color: gold;
+            text-align: center;
+        }
+
+        div {
+            background-color: #222;
+            border: 1px solid gold;
+            border-radius: 10px;
+            padding: 20px;
+            margin: 20px auto;
+            width: 60%;
+            box-shadow: 0 0 10px rgba(255, 215, 0, 0.3);
+        }
+
+        input[type="text"], select {
+            width: 80%;
+            padding: 10px;
+            margin: 8px 0;
+            border-radius: 5px;
+            border: 1px solid gold;
+            background-color: black;
+            color: white;
+        }
+
+        input[type="text"]:focus, select:focus {
+            outline: none;
+            border-color: white;
+        }
+
+        input[type="button"] {
+            background-color: gold;
+            color: black;
+            font-weight: bold;
+            padding: 10px 25px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            margin-top: 10px;
+        }
+
+        input[type="button"]:hover {
+            background-color: #ffdf32;
+        }
+
+        #output {
+            margin-top: 15px;
+            color: gold;
+            text-align: center;
+            font-weight: bold;
+        }
+
+        footer {
+            margin-top: 30px;
+            text-align: center;
+            background-color: black;
+            color: gold;
+            padding: 15px;
+            font-size: 14px;
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <h1>Pure Kickz Ordering Form</h1>
+        <nav> <br>
+            <a href="index.html">Home</a>
+            <a href="order.html">Order</a>
+            <a href="contact.html">Contact Us</a>
+        </nav>
+    </header>
+
+    <div id="div1">
+        <h2>Customer Info</h2>
+        <input type="text" id="name" placeholder="Enter your name"><br><br>
+        <input type="text" id="address" placeholder="Enter your address"><br><br>
+        <input type="text" id="contact" placeholder="Enter your contact number"><br><br>
+    </div>
+
+    <div id="div2">
+        <h2>Select Your Shoes</h2>
+        <select id="shoe1">
+            <option value="OG Sambas - 2,500 Pesos">OG Sambas – ₱2,500</option>
+            <option value="Jordan 1 Travis Scott - 7,500 Pesos">Jordan 1 Travis Scott – ₱7,500</option>
+            <option value="New Balance 9060 - 2,000 Pesos">New Balance 9060 – ₱2,000</option>
+            <option value="On Cloud Black/Ivory - 5,000 Pesos">On Cloud Black/Ivory – ₱5,000</option>
+            <option value="Lightning McQueen Crocs - 1,500 Pesos">Lightning McQueen Crocs – ₱1,500</option>
+        </select><br><br>
+        <input type="button" py-click="generate_order" value="Submit Order">
+    </div>
+
+    <div id="div3">
+        <h2>Order Summary</h2>
+        <div id="output"></div>
+    </div>
+
+    <footer>
+        <p>2025 Pure Kickz. All rights reserved.</p>
+    </footer>
+
+    <py-script src="main_order.py"></py-script>
+</body>
+</html>
